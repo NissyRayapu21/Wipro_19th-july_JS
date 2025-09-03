@@ -1,0 +1,11 @@
+package Class2;
+
+public class Restaurant {
+
+	public static void main(String[] args) {
+		
+		Thread t1 = 
+
+	}
+
+}

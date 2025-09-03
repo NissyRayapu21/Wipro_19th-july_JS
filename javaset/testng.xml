@@ -1,0 +1,27 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Functional" verbose="1" parallel="classes" thread-count="3">
+
+ 
+  <test name="FunctionalTestCases">
+<<<<<<< HEAD
+     <parameter name="username" value="student"/>
+  <parameter name="password" value="Password123"/>  
+
+    <classes>
+       <class name="Lab18aug.Login3"/>
+=======
+  <!--   <parameter name="username" value="student"/>
+  <parameter name="password" value="Password123"/>  -->
+
+    <classes>
+       <class name="Lab18aug.Cart4"/>
+>>>>>>> d371533 (second commit)
+       
+   
+    
+       
+    </classes>
+  </test>
+  
+</suite>

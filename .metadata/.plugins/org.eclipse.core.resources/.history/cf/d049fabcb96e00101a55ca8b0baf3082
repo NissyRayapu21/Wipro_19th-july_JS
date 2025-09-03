@@ -1,0 +1,10 @@
+package IOlab1;
+
+public class StuInfoBuffered {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

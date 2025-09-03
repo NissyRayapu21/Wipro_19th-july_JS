@@ -1,0 +1,10 @@
+package jdbc26;
+
+public class JDBCcon {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

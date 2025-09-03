@@ -1,0 +1,28 @@
+package Class31;
+
+public class LabNum {
+    public static void main(String[] args) {
+        printNum(1);
+    }
+
+    public static void printNum(int num) {
+        if (num <= 100) {
+            System.out.println(num);
+            printNum(num + 1); // recursive call
+        }
+    }
+    {
+
+
+    int number = 1234;   // You can change this number
+    int reverse = 0;
+
+    while (number > 0) {
+        int digit = number % 10;        // Get last digit
+        reverse = reverse * 10 + digit; // Build reversed number
+        number = number / 10;           // Remove last digit
+    }
+
+    System.out.println("Reversed number: " + reverse);
+}
+}

@@ -1,0 +1,39 @@
+package labcoll30;
+
+import java.util.ArrayList;
+
+public class ArrayLargest {
+
+	public static void main(String[] args) {
+		
+	 ArrayList<Integer> l = new ArrayList<>();
+		        l.add(1);
+		        l.add(4);
+		        l.add(3);
+		        l.add(2);
+		        l.add(5);
+
+		        int max = Integer.MAX_VALUE;
+		        int second = Integer.MIN_VALUE;
+
+		       int n;
+		            if (n> max) {
+		                second = max;
+		                max = n;
+		            } else if (n > second) {
+		                second = n;
+		            }
+
+		            if (second != Integer.MIN_VALUE) {
+		                System.out.println("Second largest: " + second);
+		            } else {
+		                System.out.println("Not enough unique elements.");
+		            }
+		        }
+		    }
+		        
+	}
+
+
+		
+

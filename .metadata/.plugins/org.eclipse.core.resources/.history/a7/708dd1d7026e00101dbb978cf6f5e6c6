@@ -1,0 +1,19 @@
+package Class31;
+
+public class LabRev {
+	 public static void main(String[] args) {
+
+	   int number = 1234;   // You can change this number
+	    int reverse = 0;
+
+	    while (number > 0) {
+	        int digit = number % 10;        // Get last digit
+	        reverse = reverse * 10 + digit; // Build reversed number
+	        number = number / 10;           // Remove last digit
+	    }
+
+	    System.out.println("Reversed number: " + reverse);
+	}
+	}
+
+

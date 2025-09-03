@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="methods" name="Failed suite [Function]" guice-stage="DEVELOPMENT" verbose="2">
+  <test thread-count="2" parallel="methods" name="FunctionTestCases(failed)" verbose="2">
+    <groups>
+      <run>
+        <include name="Smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="Lab18aug.Cart4">
+        <methods>
+          <include name="laptop"/>
+        </methods>
+      </class> <!-- Lab18aug.Cart4 -->
+    </classes>
+  </test> <!-- FunctionTestCases(failed) -->
+</suite> <!-- Failed suite [Function] -->

@@ -1,0 +1,27 @@
+package Class2;
+
+public class AutoBoxingWrapEx {
+
+	public static void main(String[] args) {
+		
+		
+		int a=100;
+		
+		//Integer i=Integer.ValueOf(a);
+		Integer i=a;
+		System.out.println(i);
+		
+		//unboxing
+		
+		Integer b= new Integer(3);
+		int x = b.intValue();
+		int j=b;
+		System.out.println(i);
+		System.out.println(j);
+				
+				
+		
+
+	}
+
+}

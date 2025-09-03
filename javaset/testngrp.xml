@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Function" verbose="2" parallel="methods" thread-count="2" >
+  <groups>
+<run>
+   <include name="Smoke"/>
+   <!--  <exclude name="Sanity"/> -->
+</run>
+</groups>
+ 
+  <test name="FunctionTestCases">
+  
+    <classes>
+       <class name="Lab18aug.Cart4"/>
+       
+    </classes>
+  </test>
+  
+</suite>

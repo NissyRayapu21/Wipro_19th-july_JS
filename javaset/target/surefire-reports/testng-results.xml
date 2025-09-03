@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+<<<<<<< HEAD
+  <suite started-at="2025-08-23T13:59:53 IST" name="Functional" finished-at="2025-08-23T14:00:34 IST" duration-ms="40618">
+    <groups>
+    </groups>
+    <test started-at="2025-08-23T13:59:53 IST" name="FunctionalTestCases" finished-at="2025-08-23T14:00:34 IST" duration-ms="40618">
+      <class name="Lab18aug.Login3">
+        <test-method signature="valid(java.lang.String,java.lang.String)[pri:0, instance:Lab18aug.Login3@2805d709]" started-at="2025-08-23T13:59:53 IST" name="valid" finished-at="2025-08-23T14:00:17 IST" duration-ms="23932" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[student]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Password123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- valid -->
+        <test-method signature="invalid()[pri:1, instance:Lab18aug.Login3@2805d709]" started-at="2025-08-23T14:00:17 IST" name="invalid" finished-at="2025-08-23T14:00:34 IST" depends-on-methods="Lab18aug.Login3.valid" duration-ms="16546" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalid -->
+      </class> <!-- Lab18aug.Login3 -->
+=======
+  <suite started-at="2025-08-26T12:54:26 IST" name="Functional" finished-at="2025-08-26T12:55:45 IST" duration-ms="79331">
+    <groups>
+    </groups>
+    <test started-at="2025-08-26T12:54:26 IST" name="FunctionalTestCases" finished-at="2025-08-26T12:55:45 IST" duration-ms="79331">
+      <class name="Lab18aug.Cart4">
+        <test-method signature="phone()[pri:0, instance:Lab18aug.Cart4@5d0a1059]" started-at="2025-08-26T12:54:26 IST" name="phone" finished-at="2025-08-26T12:55:05 IST" duration-ms="39035" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- phone -->
+        <test-method signature="laptop()[pri:1, instance:Lab18aug.Cart4@5d0a1059]" started-at="2025-08-26T12:55:05 IST" name="laptop" finished-at="2025-08-26T12:55:45 IST" duration-ms="40186" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- laptop -->
+      </class> <!-- Lab18aug.Cart4 -->
+>>>>>>> d371533 (second commit)
+    </test> <!-- FunctionalTestCases -->
+  </suite> <!-- Functional -->
+</testng-results>
